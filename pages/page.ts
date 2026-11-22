@@ -13,12 +13,15 @@ export default function (
       html.meta(attr.charset("utf-8")),
       html.meta(
         attr.name("viewport"),
-        attr.content(
-          "width=device-width, maximum-scale=1.0, user-scalable=0",
-        ),
+        attr.content("width=device-width"),
       ),
       html.title(text("Memory")),
       ...scriptOrStyles,
+      html.link(
+        attr.href("data:image/x-icon;,"),
+        attr.rel("shortcut icon"),
+        attr.type("image/x-icon"),
+      ),
     ),
     html.body(
       attr.class("page"),
