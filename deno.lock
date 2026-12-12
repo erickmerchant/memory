@@ -2,8 +2,8 @@
   "version": "5",
   "specifiers": {
     "jsr:@cfa/gitignore-parser@~0.1.4": "0.1.4",
-    "jsr:@flint/framework@~0.44.1": "0.44.1",
-    "jsr:@handcraft/lib@^6.2.0": "6.2.0",
+    "jsr:@flint/framework@~0.44.2": "0.44.2",
+    "jsr:@handcraft/lib@^6.2.1": "6.2.1",
     "jsr:@std/async@^1.5.1": "1.5.1",
     "jsr:@std/cli@^1.0.32": "1.0.32",
     "jsr:@std/crypto@^1.1.0": "1.1.0",
@@ -14,7 +14,7 @@
     "jsr:@std/internal@^1.0.14": "1.0.14",
     "jsr:@std/path@^1.1.5": "1.1.6",
     "jsr:@std/path@^1.1.6": "1.1.6",
-    "npm:@remix-run/mime@1": "1.0.0",
+    "npm:@remix-run/mime@^1.0.1": "1.0.1",
     "npm:html-rewriter-wasm@~0.4.1": "0.4.1",
     "npm:lightningcss@^1.33.0": "1.33.0",
     "npm:terser@^5.51.4": "5.51.4"
@@ -23,8 +23,8 @@
     "@cfa/gitignore-parser@0.1.4": {
       "integrity": "60d3563bbd7b8797f50c28585d7d74d231fbb56a1d9df7b0673c27cbdf60a23a"
     },
-    "@flint/framework@0.44.1": {
-      "integrity": "80b64df00e2d49b83009759248869db6e802f769bc417276e7da8054a56674a0",
+    "@flint/framework@0.44.2": {
+      "integrity": "fb072a40fbe9c818ccedfab7874099acec3a9fe605c0c49ddc6dba91336aae4b",
       "dependencies": [
         "jsr:@cfa/gitignore-parser",
         "jsr:@std/async",
@@ -40,8 +40,8 @@
         "npm:terser"
       ]
     },
-    "@handcraft/lib@6.2.0": {
-      "integrity": "c70d5b95f0cc8cdd9f70c785d55ac8bb2cde6b0454fcc43483af78e25dea6101",
+    "@handcraft/lib@6.2.1": {
+      "integrity": "75ace31d3f7f70911ded6256a9bd6eb7b812c646099defaac0b63543b457f363",
       "dependencies": [
         "jsr:@std/html"
       ]
@@ -112,8 +112,8 @@
         "@jridgewell/sourcemap-codec"
       ]
     },
-    "@remix-run/mime@1.0.0": {
-      "integrity": "sha512-oOPL/TMsNIbfNpSzjtZhTmIeqfgCYM3mQOYs13UsHKTmgLRgKfiNz4B1q/SN3juhCrtPwDwjwUEx1Vn8vp9SEg=="
+    "@remix-run/mime@1.0.1": {
+      "integrity": "sha512-TbE0l+/zBdh1hgwO02M+nF2NfwyQYH6nVNeqW0z8QAnPhbpvqCkEtpMqUtdLWgAE2nKrwgOsNLiptEU0W6fNFg=="
     },
     "acorn@8.19.0": {
       "integrity": "sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==",
@@ -228,8 +228,8 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@flint/framework@~0.44.1",
-      "jsr:@handcraft/lib@^6.2.0"
+      "jsr:@flint/framework@~0.44.2",
+      "jsr:@handcraft/lib@^6.2.1"
     ]
   }
 }
