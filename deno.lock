@@ -3,7 +3,7 @@
   "specifiers": {
     "jsr:@cfa/gitignore-parser@~0.1.4": "0.1.4",
     "jsr:@flint/framework@~0.44.2": "0.44.2",
-    "jsr:@handcraft/lib@^6.2.1": "6.2.1",
+    "jsr:@handcraft/lib@^6.2.2": "6.2.2",
     "jsr:@std/async@^1.5.1": "1.5.1",
     "jsr:@std/cli@^1.0.32": "1.0.32",
     "jsr:@std/crypto@^1.1.0": "1.1.0",
@@ -40,8 +40,8 @@
         "npm:terser"
       ]
     },
-    "@handcraft/lib@6.2.1": {
-      "integrity": "75ace31d3f7f70911ded6256a9bd6eb7b812c646099defaac0b63543b457f363",
+    "@handcraft/lib@6.2.2": {
+      "integrity": "2d9654d70cf2c837d5320a0ec04518d77e68e744f37804a9b2ea7f45bb681a8c",
       "dependencies": [
         "jsr:@std/html"
       ]
@@ -229,7 +229,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@flint/framework@~0.44.2",
-      "jsr:@handcraft/lib@^6.2.1"
+      "jsr:@handcraft/lib@^6.2.2"
     ]
   }
 }
